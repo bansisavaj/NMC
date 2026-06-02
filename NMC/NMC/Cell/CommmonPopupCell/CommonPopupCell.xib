@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Roboto-Medium.ttf">
+            <string>Roboto-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="58" id="KGk-i7-Jjw" customClass="CommonPopupCell" customModule="NMC" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="58"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="58"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="58R-rW-Q7x">
+                        <rect key="frame" x="5" y="10" width="35" height="35"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="35" id="3zb-tx-eii"/>
+                            <constraint firstAttribute="width" constant="35" id="ZHn-Td-jWz"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Entertainment" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="96f-cu-M2D">
+                        <rect key="frame" x="15" y="18" width="270" height="19"/>
+                        <fontDescription key="fontDescription" name="Roboto-Medium" family="Roboto" pointSize="16"/>
+                        <color key="textColor" name="Color000000"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="tXs-cp-d2d">
+                        <rect key="frame" x="295" y="17.5" width="20" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="20" id="ZEk-gE-YFJ"/>
+                            <constraint firstAttribute="height" constant="20" id="ZTD-wX-QC2"/>
+                        </constraints>
+                    </imageView>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="96f-cu-M2D" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="8Zd-ia-jxw"/>
+                    <constraint firstItem="tXs-cp-d2d" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="CLB-Xp-jne"/>
+                    <constraint firstItem="58R-rW-Q7x" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="QeZ-xX-ge8"/>
+                    <constraint firstItem="tXs-cp-d2d" firstAttribute="leading" secondItem="96f-cu-M2D" secondAttribute="trailing" constant="10" id="eZX-O8-rPF"/>
+                    <constraint firstItem="58R-rW-Q7x" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="h74-oi-ho1"/>
+                    <constraint firstItem="58R-rW-Q7x" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="5" id="ogW-1x-kRF"/>
+                    <constraint firstAttribute="trailing" secondItem="tXs-cp-d2d" secondAttribute="trailing" constant="5" id="q9H-as-UHr"/>
+                    <constraint firstAttribute="bottom" secondItem="58R-rW-Q7x" secondAttribute="bottom" constant="10" id="qGr-Aa-505"/>
+                    <constraint firstItem="96f-cu-M2D" firstAttribute="leading" secondItem="58R-rW-Q7x" secondAttribute="leading" constant="10" id="wOx-wV-mfK"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="imgSelection" destination="tXs-cp-d2d" id="Iv5-21-5bm"/>
+                <outlet property="lbl" destination="96f-cu-M2D" id="kZl-34-gdh"/>
+                <outlet property="mainIMG" destination="58R-rW-Q7x" id="eNP-0l-Vc7"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="96.428571428571431"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="Color000000">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

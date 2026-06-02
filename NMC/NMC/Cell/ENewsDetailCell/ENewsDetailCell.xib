@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Inter-SemiBold.ttf">
+            <string>Inter-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="384" id="KGk-i7-Jjw" customClass="ENewsDetailCell" customModule="NMC" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="421" height="384"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="421" height="384"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Uc7-Kl-M8L" customClass="UIViewX" customModule="NMC" customModuleProvider="target">
+                        <rect key="frame" x="15" y="15" width="391" height="354"/>
+                        <subviews>
+                            <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mQf-gN-oou" customClass="UIViewX" customModule="NMC" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="391" height="354"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="equalSpacing" alignment="top" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="GT3-mB-olR">
+                                        <rect key="frame" x="10" y="10" width="371" height="334"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="New Water Connection at Rs. 2025 Only" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OyR-dn-u7h">
+                                                <rect key="frame" x="0.0" y="0.0" width="371" height="16"/>
+                                                <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="13"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="BG5" translatesAutoresizingMaskIntoConstraints="NO" id="9zt-Di-V3g" customClass="UIImageViewX" customModule="NMC" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="31.333333333333343" width="371" height="240.00000000000003"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="240" id="xDq-p7-cEW"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                        <real key="value" value="15"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="14-02-2023" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1wd-57-9q5">
+                                                <rect key="frame" x="0.0" y="286.66666666666669" width="371" height="16"/>
+                                                <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="13"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="New Water Connection at Rs. 2025 Only" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K6X-4k-wri">
+                                                <rect key="frame" x="0.0" y="318" width="371" height="16"/>
+                                                <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="13"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="1wd-57-9q5" firstAttribute="leading" secondItem="GT3-mB-olR" secondAttribute="leading" id="O1S-Cm-MDz"/>
+                                            <constraint firstAttribute="trailing" secondItem="OyR-dn-u7h" secondAttribute="trailing" id="Szz-Wg-ekn"/>
+                                            <constraint firstItem="K6X-4k-wri" firstAttribute="leading" secondItem="GT3-mB-olR" secondAttribute="leading" id="XY9-ra-Cfo"/>
+                                            <constraint firstAttribute="trailing" secondItem="9zt-Di-V3g" secondAttribute="trailing" id="YWz-U5-0ns"/>
+                                            <constraint firstAttribute="trailing" secondItem="K6X-4k-wri" secondAttribute="trailing" id="tJ3-FW-lPh"/>
+                                            <constraint firstAttribute="trailing" secondItem="1wd-57-9q5" secondAttribute="trailing" id="ttk-dA-XFe"/>
+                                            <constraint firstItem="OyR-dn-u7h" firstAttribute="leading" secondItem="GT3-mB-olR" secondAttribute="leading" id="wo4-lF-yC5"/>
+                                            <constraint firstItem="9zt-Di-V3g" firstAttribute="leading" secondItem="GT3-mB-olR" secondAttribute="leading" id="yeW-Se-d7f"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="GT3-mB-olR" firstAttribute="leading" secondItem="mQf-gN-oou" secondAttribute="leading" constant="10" id="9Vg-tb-cYd"/>
+                                    <constraint firstAttribute="bottom" secondItem="GT3-mB-olR" secondAttribute="bottom" constant="10" id="A2S-yr-HER"/>
+                                    <constraint firstItem="GT3-mB-olR" firstAttribute="top" secondItem="mQf-gN-oou" secondAttribute="top" constant="10" id="ZNu-18-4wY"/>
+                                    <constraint firstAttribute="trailing" secondItem="GT3-mB-olR" secondAttribute="trailing" constant="10" id="xtn-f3-3a5"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="20"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="mQf-gN-oou" secondAttribute="bottom" id="9so-MP-hLT"/>
+                            <constraint firstItem="mQf-gN-oou" firstAttribute="top" secondItem="Uc7-Kl-M8L" secondAttribute="top" id="L3n-zY-WHA"/>
+                            <constraint firstAttribute="trailing" secondItem="mQf-gN-oou" secondAttribute="trailing" id="UoU-gU-urA"/>
+                            <constraint firstItem="mQf-gN-oou" firstAttribute="leading" secondItem="Uc7-Kl-M8L" secondAttribute="leading" id="ycA-j3-JIn"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="20"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadowColor">
+                                <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                <real key="value" value="0.10000000000000001"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowRadius">
+                                <real key="value" value="3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOffsetY">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="Uc7-Kl-M8L" secondAttribute="trailing" constant="15" id="UyK-e7-uIB"/>
+                    <constraint firstItem="Uc7-Kl-M8L" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="15" id="kJX-MD-pS0"/>
+                    <constraint firstItem="Uc7-Kl-M8L" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="nWS-hZ-hCg"/>
+                    <constraint firstAttribute="bottom" secondItem="Uc7-Kl-M8L" secondAttribute="bottom" constant="15" id="yZI-HT-zHk"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="imgView" destination="9zt-Di-V3g" id="C2o-NR-FRo"/>
+                <outlet property="lblDate" destination="1wd-57-9q5" id="1mM-qx-rQd"/>
+                <outlet property="lblEditionDesc" destination="K6X-4k-wri" id="4Am-dn-eJf"/>
+                <outlet property="lblTitle" destination="OyR-dn-u7h" id="cxh-FW-5bg"/>
+            </connections>
+            <point key="canvasLocation" x="84.732824427480907" y="147.88732394366198"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="BG5" width="512" height="1108"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

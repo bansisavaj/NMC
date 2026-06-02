@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Inter-Regular.ttf">
+            <string>Inter-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="OtherServiceCell" id="gTV-IL-0wX" customClass="OtherServiceCell" customModule="NMC" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="206" height="89"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="206" height="89"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="f41-ED-oSQ" customClass="UIViewX" customModule="NMC" customModuleProvider="target">
+                        <rect key="frame" x="8" y="10" width="190" height="69"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="BG2" translatesAutoresizingMaskIntoConstraints="NO" id="zsN-tN-Fda">
+                                <rect key="frame" x="10" y="14.666666666666671" width="40" height="40"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="dDg-tI-kqM"/>
+                                    <constraint firstAttribute="width" constant="40" id="fxU-3F-Cw6"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" minimumFontSize="10" translatesAutoresizingMaskIntoConstraints="NO" id="u40-6X-bu7">
+                                <rect key="frame" x="60" y="15" width="120" height="39"/>
+                                <string key="text">Aadhar Card
+Related Service</string>
+                                <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="14"/>
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="u40-6X-bu7" secondAttribute="bottom" constant="15" id="41P-DW-bR8"/>
+                            <constraint firstItem="u40-6X-bu7" firstAttribute="leading" secondItem="zsN-tN-Fda" secondAttribute="trailing" constant="10" id="6GN-Lc-IR3"/>
+                            <constraint firstItem="u40-6X-bu7" firstAttribute="centerY" secondItem="f41-ED-oSQ" secondAttribute="centerY" id="Y1e-Hh-TaQ"/>
+                            <constraint firstAttribute="trailing" secondItem="u40-6X-bu7" secondAttribute="trailing" constant="10" id="cVB-WH-cBw"/>
+                            <constraint firstItem="zsN-tN-Fda" firstAttribute="centerY" secondItem="f41-ED-oSQ" secondAttribute="centerY" id="oaV-P7-iqV"/>
+                            <constraint firstItem="u40-6X-bu7" firstAttribute="top" secondItem="f41-ED-oSQ" secondAttribute="top" constant="15" id="vFn-iJ-T87"/>
+                            <constraint firstItem="zsN-tN-Fda" firstAttribute="leading" secondItem="f41-ED-oSQ" secondAttribute="leading" constant="10" id="xUa-Rw-Tnw"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                <real key="value" value="0.10000000000000001"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadowColor">
+                                <color key="value" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowRadius">
+                                <real key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOffsetY">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="f41-ED-oSQ" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="8" id="NtU-dJ-aab"/>
+                <constraint firstAttribute="bottom" secondItem="f41-ED-oSQ" secondAttribute="bottom" constant="10" id="WJw-HX-KxK"/>
+                <constraint firstAttribute="trailing" secondItem="f41-ED-oSQ" secondAttribute="trailing" constant="8" id="rP3-za-nRD"/>
+                <constraint firstItem="f41-ED-oSQ" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="10" id="y4E-uj-IwU"/>
+            </constraints>
+            <size key="customSize" width="206" height="89"/>
+            <connections>
+                <outlet property="imgView" destination="zsN-tN-Fda" id="b1J-Vm-FqJ"/>
+                <outlet property="lblTitle" destination="u40-6X-bu7" id="h55-mq-bak"/>
+            </connections>
+            <point key="canvasLocation" x="129.7709923664122" y="11.619718309859156"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="BG2" width="692" height="1506"/>
+    </resources>
+</document>

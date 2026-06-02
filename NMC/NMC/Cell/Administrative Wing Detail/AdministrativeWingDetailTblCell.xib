@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Inter-Regular.ttf">
+            <string>Inter-Regular</string>
+        </array>
+        <array key="Inter-SemiBold.ttf">
+            <string>Inter-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="385" id="KGk-i7-Jjw" customClass="AdministrativeWingDetailTblCell" customModule="NMC" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="422" height="385"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="422" height="385"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="8Tf-WZ-oWf" customClass="UIViewX" customModule="NMC" customModuleProvider="target">
+                        <rect key="frame" x="15" y="5" width="392" height="235"/>
+                        <subviews>
+                            <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pnJ-wT-Ie9" customClass="UIViewX" customModule="NMC" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="392" height="235"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BIh-NU-Rb7">
+                                        <rect key="frame" x="0.0" y="200" width="392" height="35"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="pVn-cc-dQN">
+                                                <rect key="frame" x="20" y="5" width="352" height="25"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="npO-4Y-vAc">
+                                                        <rect key="frame" x="0.0" y="0.0" width="171" height="25"/>
+                                                        <subviews>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mobile. No." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dgf-wz-QfK">
+                                                                <rect key="frame" x="0.0" y="0.0" width="171" height="12.666666666666666"/>
+                                                                <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="10"/>
+                                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="+91 7387499789" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="q8v-Ow-dea">
+                                                                <rect key="frame" x="0.0" y="12.666666666666657" width="171" height="12.333333333333336"/>
+                                                                <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="10"/>
+                                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="5O5-tY-fZU">
+                                                        <rect key="frame" x="181" y="0.0" width="171" height="25"/>
+                                                        <subviews>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="E-mail" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oRI-DH-eJT">
+                                                                <rect key="frame" x="0.0" y="0.0" width="171" height="12.666666666666666"/>
+                                                                <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="10"/>
+                                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="amcgeneral.ngp@gmail.com" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jNh-8f-SKF">
+                                                                <rect key="frame" x="0.0" y="12.666666666666657" width="171" height="12.333333333333336"/>
+                                                                <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="10"/>
+                                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" red="0.062745098039215685" green="0.38431372549019605" blue="0.4392156862745098" alpha="1" colorSpace="calibratedRGB"/>
+                                        <constraints>
+                                            <constraint firstItem="pVn-cc-dQN" firstAttribute="leading" secondItem="BIh-NU-Rb7" secondAttribute="leading" constant="20" id="S8U-lZ-Tlb"/>
+                                            <constraint firstAttribute="bottom" secondItem="pVn-cc-dQN" secondAttribute="bottom" constant="5" id="eBN-5a-9IU"/>
+                                            <constraint firstAttribute="height" constant="35" id="oRq-AA-hrY"/>
+                                            <constraint firstItem="pVn-cc-dQN" firstAttribute="top" secondItem="BIh-NU-Rb7" secondAttribute="top" constant="5" id="z1c-BM-Xf4"/>
+                                            <constraint firstAttribute="trailing" secondItem="pVn-cc-dQN" secondAttribute="trailing" constant="20" id="zH9-PI-LlB"/>
+                                        </constraints>
+                                    </view>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Logo" translatesAutoresizingMaskIntoConstraints="NO" id="fat-mv-jvZ" customClass="UIImageViewX" customModule="NMC" customModuleProvider="target">
+                                        <rect key="frame" x="10" y="10" width="120" height="180"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="180" id="E3V-im-DM4"/>
+                                            <constraint firstAttribute="width" constant="120" id="Xci-GQ-v2s"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                <real key="value" value="10"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </imageView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillProportionally" alignment="top" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="nVG-hl-0do">
+                                        <rect key="frame" x="150" y="10" width="222" height="180"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="EIn-un-BXF">
+                                                <rect key="frame" x="0.0" y="0.0" width="222" height="34.666666666666664"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Name" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Gsz-nN-F7m">
+                                                        <rect key="frame" x="0.0" y="0.0" width="222" height="18.666666666666668"/>
+                                                        <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="12"/>
+                                                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Kalpit Rathod" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IMA-sw-71v">
+                                                        <rect key="frame" x="0.0" y="18.666666666666664" width="222" height="16"/>
+                                                        <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="13"/>
+                                                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="TMH-fn-nVM">
+                                                <rect key="frame" x="0.0" y="44.666666666666657" width="222" height="88"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Designation" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6Hb-rw-9qj">
+                                                        <rect key="frame" x="0.0" y="0.0" width="222" height="25"/>
+                                                        <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="12"/>
+                                                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Hon. AdministratorHon. AdministratorHon. AdministratorHon. AdministratorHon. Administrator" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yso-SG-VrX">
+                                                        <rect key="frame" x="0.0" y="25.000000000000007" width="222" height="62.999999999999993"/>
+                                                        <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="13"/>
+                                                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Zhz-UV-tPP">
+                                                <rect key="frame" x="0.0" y="142.66666666666666" width="222" height="37.333333333333343"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Office Telephone No." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="N4o-BN-Mm9">
+                                                        <rect key="frame" x="0.0" y="0.0" width="222" height="21.333333333333332"/>
+                                                        <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="12"/>
+                                                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="2567003" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RX4-VO-Bdn">
+                                                        <rect key="frame" x="0.0" y="21.333333333333343" width="222" height="16"/>
+                                                        <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="13"/>
+                                                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="Zhz-UV-tPP" secondAttribute="trailing" id="056-lt-ZYD"/>
+                                            <constraint firstAttribute="trailing" secondItem="TMH-fn-nVM" secondAttribute="trailing" id="dZq-y4-DfC"/>
+                                            <constraint firstAttribute="trailing" secondItem="EIn-un-BXF" secondAttribute="trailing" id="nZZ-e8-2ci"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="fat-mv-jvZ" firstAttribute="leading" secondItem="pnJ-wT-Ie9" secondAttribute="leading" constant="10" id="03v-cI-zzV"/>
+                                    <constraint firstAttribute="trailing" secondItem="nVG-hl-0do" secondAttribute="trailing" constant="20" id="6Vq-CT-W2d"/>
+                                    <constraint firstItem="nVG-hl-0do" firstAttribute="top" secondItem="pnJ-wT-Ie9" secondAttribute="top" constant="10" id="FX7-M9-Mz3"/>
+                                    <constraint firstItem="BIh-NU-Rb7" firstAttribute="top" secondItem="fat-mv-jvZ" secondAttribute="bottom" constant="10" id="HmF-mF-1UM"/>
+                                    <constraint firstItem="BIh-NU-Rb7" firstAttribute="leading" secondItem="pnJ-wT-Ie9" secondAttribute="leading" id="NyB-hS-zS3"/>
+                                    <constraint firstAttribute="trailing" secondItem="BIh-NU-Rb7" secondAttribute="trailing" id="VqK-uy-oZe"/>
+                                    <constraint firstItem="BIh-NU-Rb7" firstAttribute="top" secondItem="nVG-hl-0do" secondAttribute="bottom" constant="10" id="aFo-fd-Cki"/>
+                                    <constraint firstAttribute="bottom" secondItem="BIh-NU-Rb7" secondAttribute="bottom" id="d0d-Yb-yyU"/>
+                                    <constraint firstItem="nVG-hl-0do" firstAttribute="leading" secondItem="fat-mv-jvZ" secondAttribute="trailing" constant="20" id="fMS-om-Ss3"/>
+                                    <constraint firstItem="fat-mv-jvZ" firstAttribute="top" secondItem="pnJ-wT-Ie9" secondAttribute="top" constant="10" id="gi8-9a-JlM"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="20"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="pnJ-wT-Ie9" secondAttribute="bottom" id="1bn-zr-wt6"/>
+                            <constraint firstItem="pnJ-wT-Ie9" firstAttribute="leading" secondItem="8Tf-WZ-oWf" secondAttribute="leading" id="FcZ-v0-EWf"/>
+                            <constraint firstItem="pnJ-wT-Ie9" firstAttribute="top" secondItem="8Tf-WZ-oWf" secondAttribute="top" id="KBx-j3-eHU"/>
+                            <constraint firstAttribute="trailing" secondItem="pnJ-wT-Ie9" secondAttribute="trailing" id="sg5-Pu-Ewy"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="20"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadowColor">
+                                <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                <real key="value" value="0.10000000000000001"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowRadius">
+                                <real key="value" value="3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOffsetY">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="8Tf-WZ-oWf" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="0gN-fD-Oq5"/>
+                    <constraint firstAttribute="trailing" secondItem="8Tf-WZ-oWf" secondAttribute="trailing" constant="15" id="LUB-Cx-LLt"/>
+                    <constraint firstItem="8Tf-WZ-oWf" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="NS4-BF-syY"/>
+                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="8Tf-WZ-oWf" secondAttribute="bottom" constant="5" id="hFU-kc-BWu"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="imgView" destination="fat-mv-jvZ" id="vSw-CO-WTV"/>
+                <outlet property="lblDesignation" destination="yso-SG-VrX" id="6DF-9m-uXi"/>
+                <outlet property="lblEmail" destination="jNh-8f-SKF" id="KNg-I0-hh2"/>
+                <outlet property="lblMobileNo" destination="q8v-Ow-dea" id="IFM-SS-kJR"/>
+                <outlet property="lblName" destination="IMA-sw-71v" id="DiI-82-sfq"/>
+                <outlet property="lblTelephone" destination="RX4-VO-Bdn" id="reZ-kO-F6l"/>
+            </connections>
+            <point key="canvasLocation" x="201.52671755725191" y="117.25352112676057"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="Logo" width="120" height="120"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
